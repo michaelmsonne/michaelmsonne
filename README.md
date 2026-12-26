@@ -239,6 +239,7 @@ The Microsoft MVP Award is an annual recognition given to exceptional, independe
 ## 📝 Latest Blog Posts activities
 
 <!-- LATESTACTIVITYBLOG:START -->
+- [Microsoft Defender for Endpoint &lpar;MDE&rpar; Health Check: Validate Tenant, Onboarding History, Connectivity &amp; Status with PowerShell](https://blog.sonnes.cloud/validate-mdestate-a-powershell-script-to-check-which-mde-tenant-a-device-is-really-onboarded-to/)
 - [GSATraceRT for Microsoft Entra Private Access is Now Generally Available!](https://blog.sonnes.cloud/global-secure-access-gsatracert-is-now-generally-available-for-private-access/)
 - [Global Secure Access - Device Access is here!](https://blog.sonnes.cloud/global-secure-access-device-access/)
 - [Entra Privilege Identity Management &lpar;PIM&rpar; - Role activation and more now possible at MyAccess](https://blog.sonnes.cloud/entra-id-pim-in-myaccess-overview/)
@@ -268,7 +269,6 @@ The Microsoft MVP Award is an annual recognition given to exceptional, independe
 - [Introducing HVTools: Your new tool for Hyper-V/Clusters and Azure Local overview](https://blog.sonnes.cloud/introducing-hvtools-your-new-tool-for-hyper-v-clusters-and-azure-local-overview/)
 - [Defender for Endpoint - New feature is out: Live response file library!](https://blog.sonnes.cloud/defender-for-endpoint-new-feature-is-out-live-response-file-library/)
 - [Microsoft Artifact Signing Region Requirement Errors: Root Cause and Fix](https://blog.sonnes.cloud/microsoft-artifact-signing-region-requirement-errors-root-cause-and-fix/)
-- [Visual Studio Enterprise Partner Benefits – a Heads-Up!](https://blog.sonnes.cloud/visual-studio-enterprise-partner-benefits-a-heads-up/)
 <!-- LATESTACTIVITYBLOG:END -->
 
 Try to start up a [blog](https://blog.sonnes.cloud/) - check it out!...
