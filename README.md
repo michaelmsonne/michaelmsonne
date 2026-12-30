@@ -191,6 +191,7 @@ The Microsoft MVP Award is an annual recognition given to exceptional, independe
 ## 📝 Latest Blog Posts activities
 
 <!-- LATESTACTIVITYBLOG:START -->
+- [PowerShell: Download the newest Global Secure Access client for Windows](https://blog.sonnes.cloud/powershell-download-the-newest-global-secure-access-client-for-windows/)
 - [Introducing Certificate Chain Exporter: My Take on a Mystery Microsoft-Signed Tool with &#39;Unknown&#39; Reputation](https://blog.sonnes.cloud/introducing-certificate-chain-exporter-my-take-on-a-mystery-microsoft-signed-tool/)
 - [Reflecting on the year 2026: Another Year of Growth, Tools, and Community 🚀](https://blog.sonnes.cloud/reflecting-on-the-year-2026-another-year-of-growth-tools-and-community/)
 - [Microsoft Defender for Endpoint &lpar;MDE&rpar; Health Check: Validate Tenant, Onboarding History, Connectivity &amp; Status with PowerShell](https://blog.sonnes.cloud/validate-mdestate-a-powershell-script-to-check-which-mde-tenant-a-device-is-really-onboarded-to/)
@@ -220,7 +221,6 @@ The Microsoft MVP Award is an annual recognition given to exceptional, independe
 - [Introducing the Active Directory Domain Page in Microsoft Defender](https://blog.sonnes.cloud/introducing-the-active-directory-domain-page-in-microsoft-defender/)
 - [The Curious Case of the &quot;Release&quot; Button bug in Defender for Office Quarantine](https://blog.sonnes.cloud/the-curious-case-of-the-release-button-bug-in-defender-for-office-quarantine/)
 - [Microsoft Defender - Nation State Notifications](https://blog.sonnes.cloud/microsoft-defender-nation-state-notifications/)
-- [Introducing HVTools: Your new tool for Hyper-V/Clusters and Azure Local overview](https://blog.sonnes.cloud/introducing-hvtools-your-new-tool-for-hyper-v-clusters-and-azure-local-overview/)
 <!-- LATESTACTIVITYBLOG:END -->
 
 Try to start up a [blog](https://blog.sonnes.cloud/) - check it out!...
